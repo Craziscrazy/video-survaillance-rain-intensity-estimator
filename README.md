@@ -1,4 +1,3 @@
-::: {align="center"}
 # 🌧️ SARID --- Smart Rainfall Analysis
 
 ### AI-Powered Rainfall Intensity & Density Estimation Using Audio and Video
